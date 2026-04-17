@@ -51,9 +51,11 @@ If the GPU model changes, the ZED SDK version changes, or you switch to a differ
 
 ## Run The Container
 
+From the workspace root:
+
 ```bash
-cd /media/gvb/ssd24ubuntu/robotspace2/3DRecon/ws_vlp16zed2ifusion
-./docker/run.sh
+WS_ROOT="$(pwd)"
+"${WS_ROOT}/docker/run.sh"
 ```
 
 Inside the container, the image already contains the rest of the ROS workspace from the last build. The host mounts above let you iterate on the custom launch file and `vlp16zed2ifusion` package while keeping the ZED runtime state persistent.
@@ -67,11 +69,11 @@ Inside the container, the image already contains the rest of the ROS workspace f
 Useful commands:
 
 ```bash
-cd /media/gvb/ssd24ubuntu/robotspace2/3DRecon/ws_vlp16zed2ifusion
-./run_live_overlay.sh
-./run_live_overlay.sh --save-first-frame --max-frames 60
-./run_live_overlay.sh --config /media/gvb/ssd24ubuntu/robotspace2/3DRecon/ws_vlp16zed2ifusion/config/live_overlay_default.json
-./run_rotation_tuner.sh
+WS_ROOT="$(pwd)"
+"${WS_ROOT}/run_live_overlay.sh"
+"${WS_ROOT}/run_live_overlay.sh" --save-first-frame --max-frames 60
+"${WS_ROOT}/run_live_overlay.sh" --config "${WS_ROOT}/config/live_overlay_default.json"
+"${WS_ROOT}/run_rotation_tuner.sh"
 ```
 
 ## Extrinsic Default
