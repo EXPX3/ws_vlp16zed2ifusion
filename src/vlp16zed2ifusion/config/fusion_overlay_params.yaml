@@ -1,0 +1,22 @@
+vlp16zed2ifusion:
+  ros__parameters:
+    map_frame: map
+    zed_root_frame: zed_camera_link
+    zed_center_frame: zed_camera_center
+    lidar_frame: velodyne
+
+    image_topic: /zed/zed_node/rgb/color/rect/image
+    camera_info_topic: /zed/zed_node/rgb/color/rect/camera_info
+    lidar_topic: /velodyne_points
+    projected_image_topic: /vlp16zed2ifusion/projected_image
+
+    map_to_zed_root_xyz_m: [0.0, 0.0, -0.015]
+    map_to_zed_root_rpy_deg: [0.0, 0.0, 0.0]
+
+    zed_center_to_lidar_xyz_m: [-0.045, 0.0, 0.078]
+    zed_center_to_lidar_rpy_deg: [0.0, 0.0, 0.0]
+
+    dot_radius_px: 2
+    min_range_m: 0.0
+    max_range_m: 120.0
+    max_cloud_age_sec: 0.20

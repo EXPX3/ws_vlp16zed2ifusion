@@ -1,0 +1,27 @@
+{
+  "lidar": {
+    "udp_port": 2368,
+    "sensor_ip": "",
+    "min_points_per_scan": 4000
+  },
+  "camera": {
+    "resolution": "HD720",
+    "fps": 30
+  },
+  "extrinsics": {
+    "lidar_origin_in_camera_m": [
+      0.0,
+      -0.078,
+      -0.045
+    ],
+    "lidar_rotation_correction_deg": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "display": {
+    "dot_radius_px": 1,
+    "snapshot_dir": "snapshots"
+  }
+}
